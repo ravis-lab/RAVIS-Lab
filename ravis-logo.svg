@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" role="img" aria-labelledby="title desc">
+  <title id="title">RAVIS Lab</title>
+  <desc id="desc">Gold geometric R mark with RAVIS Lab wordmark</desc>
+  <rect x="1" y="1" width="70" height="70" rx="14" fill="#082b39" stroke="#b88b43" stroke-width="2"/>
+  <path d="M21 52V20h18c8 0 13 5 13 12s-5 12-13 12H21M38 44l15 12" fill="none" stroke="#e9bd68" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="round"/>
+  <circle cx="48.5" cy="25" r="3" fill="#fff"/>
+  <text x="89" y="38" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="29" letter-spacing="2">RAVIS</text>
+  <text x="91" y="57" fill="#e9bd68" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="13" letter-spacing="4">LAB</text>
+</svg>
